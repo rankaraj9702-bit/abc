@@ -1,0 +1,31 @@
+# Environment secrets & local broker tokens (NEVER commit)
+.env
+.env.*
+!.env.example
+.secrets/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
